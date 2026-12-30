@@ -1,6 +1,6 @@
 [← Portfolio](README.md)
 
-# Horizon CSV Runner
+# CSV Platform Runner
 
 Python · Shell · Google Sheets · MySQL
 
